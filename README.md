@@ -4,15 +4,20 @@ IHK-Fachinformatiker für Systemintegration auf dem Weg in die Datenanalyse. Bis
 
 ## Woran ich gerade arbeite
 
-**Abschlussprojekt: Gesundheitswesen in Deutschland** (Gruppenprojekt, Nov.–Dez. 2026)
+**Abschlussprojekt: Gesundheitswesen in Deutschland – End-to-End Data Analytics** (Gruppenprojekt, Nov.–Dez. 2026)
 
-Wie unterscheiden sich Gesundheitsausgaben und Mortalität zwischen Regionen und über die Zeit, und welche demografischen und sozioökonomischen Faktoren hängen damit zusammen? Wir nutzen öffentliche Daten von Destatis, Eurostat, INKAR und GBE. Die Pipeline läuft von AWS S3 über Snowflake und dbt bis zum Power-BI-Dashboard.
+Zentrale Frage: Sind die Krankheitsgruppen mit den höchsten Krankheitskosten zugleich die mit den meisten Todesfällen? Dazu schauen wir auf die Entwicklung über die Zeit, Unterschiede nach Alter und Geschlecht, Gesundheitsausgaben, Krankenhauskapazitäten und regionale sozioökonomische Faktoren.
 
-Mein Teil: Gesundheitsausgaben, Krankheitskosten und eine lineare Regression auf Kreisebene mit Cross-Validation.
+- **Daten:** Gesundheitsberichterstattung des Bundes (GBE) und INKAR (BBSR)
+- **Pipeline:** Python und Power Query → AWS S3 → Snowflake → dbt (Staging, Intermediate, Marts, Tests) → Power BI
+- **Datenmodell:** dimensionales Modell mit mehreren Faktentabellen und gemeinsamen Dimensionen
+- **Mein Teil:** Gesundheitsausgaben und Krankheitskosten in Power BI, gemeinsames Semantikmodell, lineare Regression auf Kreisebene mit Cross-Validation
+
+Das Projekt-Repository ist während der Projektphase noch privat.
 
 ## Tools
 
-Python (Pandas, Seaborn, SciPy) · SQL · Excel & Power Query · Power BI & DAX · AWS · Snowflake · dbt · n8n · Git & GitHub · Jira
+Python (Pandas, Seaborn, SciPy) · SQL · Excel & Power Query · Power BI & DAX · AWS S3 · Snowflake · dbt · n8n · Git & GitHub · Jira
 
 ## Weiterbildung am Data Science Institute
 
