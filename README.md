@@ -24,6 +24,8 @@ Das Projekt-Repository ist während der Projektphase noch privat.
 
 ## Tools
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white) ![AWS S3](https://img.shields.io/badge/AWS%20S3-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+
 Python (Pandas, Seaborn, SciPy) · SQL · Excel & Power Query · Power BI & DAX · AWS S3 · Snowflake · dbt · n8n · Git & GitHub · Jira
 
 ## Weiterbildung am Data Science Institute
@@ -45,4 +47,6 @@ IT-Support für Zahnarztpraxen (Telematikinfrastruktur, Kartenlesegeräte) und f
 
 Ab Januar 2027 offen für Stellen als Data/BI-Analyst, Junior Data Engineer oder im IT-Support mit Datenbezug, remote oder in OWL, Köln und Düsseldorf.
 
-[LinkedIn](https://www.linkedin.com/in/achraf-bougana)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Achraf%20Bougana-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/achraf-bougana)
+
+Sprachen: Deutsch (fließend), Italienisch und Arabisch (Muttersprache), Englisch (Grundkenntnisse)
