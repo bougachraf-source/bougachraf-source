@@ -19,7 +19,7 @@ Das Projekt-Repository ist während der Projektphase noch privat.
 
 | Projekt | Worum es geht | Tools |
 | --- | --- | --- |
-| [eda-futterart-huehner](https://github.com/bougachraf-source/eda-futterart-huehner) | Explorative Datenanalyse: Wie stark hängt das Gewicht von Küken von der Futterart ab? Mit Statistik-Tests und Streamlit-App | Python, Pandas, Seaborn, SciPy, Streamlit |
+| [eda-futterart-huehner](https://github.com/bougachraf-source/eda-futterart-huehner) | Explorative Datenanalyse: Wie stark hängt das Gewicht von Hühnern von der Futterart ab? Mit Statistik-Tests und Streamlit-App | Python, Pandas, Seaborn, SciPy, Streamlit |
 | [dbt-snowflake-critical-loot](https://github.com/bougachraf-source/dbt-snowflake-critical-loot) | Sternschema für Spieldaten in Snowflake, mit dbt modelliert und getestet | Snowflake, dbt, SQL |
 
 ## Tools
