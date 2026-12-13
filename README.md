@@ -15,6 +15,13 @@ Zentrale Frage: Sind die Krankheitsgruppen mit den höchsten Krankheitskosten zu
 
 Das Projekt-Repository ist während der Projektphase noch privat.
 
+## Projekte
+
+| Projekt | Worum es geht | Tools |
+| --- | --- | --- |
+| [eda-futterart-huehner](https://github.com/bougachraf-source/eda-futterart-huehner) | Explorative Datenanalyse: Wie stark hängt das Gewicht von Küken von der Futterart ab? Mit Statistik-Tests und Streamlit-App | Python, Pandas, Seaborn, SciPy, Streamlit |
+| [dbt-snowflake-critical-loot](https://github.com/bougachraf-source/dbt-snowflake-critical-loot) | Sternschema für Spieldaten in Snowflake, mit dbt modelliert und getestet | Snowflake, dbt, SQL |
+
 ## Tools
 
 Python (Pandas, Seaborn, SciPy) · SQL · Excel & Power Query · Power BI & DAX · AWS S3 · Snowflake · dbt · n8n · Git & GitHub · Jira
